@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>𝐇𝐀𝐏𝐏𝐘 𝐁𝐈𝐑𝐓𝐇𝐃𝐀𝐘 💖</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Kanit',sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+/* พื้นหลังขยับ */
+.bg{
+    position:fixed;
+    top:0;
+    left:0;
+    width:110%;
+    height:110%;
+    background:url('background.jpg') center/cover no-repeat;
+    animation:zoomBg 15s ease-in-out infinite alternate;
+    z-index:-2;
+}
+
+/* เบลอพื้นหลัง */
+.overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(4px);
+    z-index:-1;
+}
+
+/* เอฟเฟกต์พื้นหลังขยับ */
+@keyframes zoomBg{
+    0%{
+        transform:scale(1) translate(0,0);
+    }
+    100%{
+        transform:scale(1.1) translate(-20px,-20px);
+    }
+}
+
+/* กล่อง */
+.card{
+    width:380px;
+    background:rgba(255,255,255,0.85);
+    border-radius:30px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    animation:float 3s ease-in-out infinite;
+}
+
+/* กล่องลอย */
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+/* รูป */
+.profile{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:25px;
+    border:5px solid #ffb6d9;
+    margin-bottom:15px;
+}
+
+/* ข้อความ */
+h1{
+    color:#ff5f95;
+    margin-bottom:10px;
+}
+
+p{
+    color:#444;
+    font-size:18px;
+    line-height:1.6;
+}
+
+/* ปุ่ม */
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    border-radius:50px;
+    background:#ff7fb0;
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+}
+
+/* หัวใจลอย */
+.heart{
+    position:absolute;
+    bottom:-50px;
+    font-size:25px;
+    animation:fly 8s linear infinite;
+}
+
+@keyframes fly{
+    0%{
+        transform:translateY(0) scale(0.5);
+        opacity:0;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) scale(1.5);
+        opacity:0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- พื้นหลัง -->
+<div class="bg"></div>
+<div class="overlay"></div>
+
+<!-- หัวใจ -->
+<div class="heart" style="left:10%;animation-delay:0s;">💖</div>
+<div class="heart" style="left:30%;animation-delay:2s;">💕</div>
+<div class="heart" style="left:50%;animation-delay:4s;">💗</div>
+<div class="heart" style="left:70%;animation-delay:1s;">💞</div>
+<div class="heart" style="left:90%;animation-delay:3s;">💘</div>
+
+<!-- กล่อง -->
+<div class="card">
+
+    <h1> 𝐇𝐀𝐏𝐏𝐘 𝐁𝐈𝐑𝐓𝐇𝐃𝐀𝐘 🌸</h1>
+
+    <!-- รูป -->
+    <img src="images/img.png" class="profile">
+
+    <p>
+        ขอบคุณที่อยู่ข้างกันมาตลอด ✨<br>
+           รักมากที่สุดเลย 💕 💕
+    </p>
+
+    <a href="page2.html" class="btn">
+ลองกดดูจิ 💖
+</a>
+
+    <!-- เพลง -->
+    <audio controls autoplay loop style="width:100%; margin-top:20px;">
+        <source src="เพลง/newmp3.mp3" type="audio/mp3">
+    </audio>
+
+</div>
+
+</body>
+</html>

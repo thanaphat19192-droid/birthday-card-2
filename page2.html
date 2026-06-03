@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Full Screen Image</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Kanit;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+}
+
+/* รูปเต็มจอ */
+.bg{
+    width:100%;
+    height:100vh;
+    background:url('images/imgggg.png') center/cover no-repeat;
+    position:relative;
+}
+
+/* กล่องข้อความ */
+.text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    
+    color:white;
+    text-align:center;
+
+    background:rgba(0,0,0,0.3);
+    padding:25px;
+    border-radius:20px;
+
+    backdrop-filter:blur(5px);
+}
+
+/* หัวข้อ */
+.text h1{
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+/* ข้อความ */
+.text p{
+    font-size:22px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg">
+
+    <div class="text">
+   <h1>🎂 Happy Birthday My Love 💖</h1>
+
+<p>
+สุขสันต์วันเกิดนะคนเก่งของเค้า 🎉💞<br>
+ขอให้ปีนี้เต็มไปด้วยรอยยิ้ม ความสุข และเรื่องดีๆ ✨🌈<br><br>
+
+ขอบคุณที่เข้ามาเป็นความน่ารักในชีวิตเค้า 💗<br>
+อยู่ด้วยกันไปนานๆเลยนะะ 🫶🌸<br><br>
+
+รักที่สุดเลย 💕🐻
+</p>
+
+ </a>
+
+    <!-- เพลง -->
+    <audio controls autoplay loop style="width:100%; margin-top:20px;">
+        <source src="เพลง/newmp3.mp3" type="audio/mp3">
+    </audio>
+    </div>
+
+</div>
+
+</body>
+</html>
